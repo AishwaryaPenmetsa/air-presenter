@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Presenter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="bar">
+  <b>✋ Air Presenter</b>
+  <select id="camSel" title="Camera"><option>Starting camera…</option></select>
+  <label class="btn">Load slides (images)<input id="files" type="file" accept="image/*" multiple hidden></label>
+  <button id="saveBtn">Save slide (PNG)</button>
+  <button id="undoBtn">Undo</button>
+  <button id="clrBtn">Clear ink</button>
+  <button id="camBtn">Switch camera</button>
+  <button id="fsBtn">Fullscreen</button>
+  <span id="info"></span>
+</div>
+<div id="pv"><canvas id="pvc" width="260" height="195"></canvas><div id="pose">Loading…</div></div>
+<video id="vid" playsinline muted autoplay style="position:fixed;left:0;top:0;width:2px;height:2px;opacity:0.01;pointer-events:none"></video>
+<script src="app.js"></script>
+</body>
+</html>

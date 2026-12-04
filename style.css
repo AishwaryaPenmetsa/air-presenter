@@ -1,0 +1,11 @@
+html,body{margin:0;height:100%;background:#0b0d17;overflow:hidden;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#eef0ff}
+  canvas#stage{position:fixed;inset:0;width:100%;height:100%;display:block}
+  #bar{position:fixed;top:0;left:0;right:0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 14px;background:rgba(10,12,24,.82);backdrop-filter:blur(6px);font-size:13px;transition:opacity .5s;z-index:5}
+  #bar.hide{opacity:0}
+  #bar b{font-size:15px}
+  select,button,.btn{background:#1b2040;color:#eef0ff;border:1px solid #3a4180;border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer;max-width:260px}
+  select:hover,button:hover,.btn:hover{background:#262d5c}
+  #info{margin-left:auto;opacity:.8}
+  #pv{position:fixed;right:14px;bottom:14px;z-index:4;border:1px solid rgba(255,255,255,.25);border-radius:12px;overflow:hidden;background:#000}
+  #pv canvas{display:block;width:260px;height:195px}
+  #pose{position:absolute;left:0;right:0;bottom:0;padding:5px 8px;font-size:12px;background:rgba(0,0,0,.6)}
